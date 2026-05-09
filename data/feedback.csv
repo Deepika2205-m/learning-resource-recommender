@@ -1,0 +1,15 @@
+user_id,item_id,rating,helpful
+U001,R001,4,true
+U001,R002,5,true
+U001,R004,2,false
+U002,R004,5,true
+U002,R005,4,true
+U002,R010,2,false
+U003,R006,5,true
+U003,R007,4,true
+U004,R008,5,true
+U004,R009,4,true
+U005,R010,5,true
+U005,R011,4,true
+U006,R012,4,true
+U006,R013,5,true
